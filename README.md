@@ -121,6 +121,7 @@ Feel free to share this list with others!
 * [Awesome-LiDAR-Visual-SLAM](https://github.com/sjtuyinjie/awesome-LiDAR-Visual-SLAM)
 * [Awesome-LiDAR-Camera-Calibration](https://github.com/Deephome/Awesome-LiDAR-Camera-Calibration)
 * FAST_LIO_LOCALIZATION_HUMANOID: [Github](https://github.com/deepglint/FAST_LIO_LOCALIZATION_HUMANOID)
+* Open 9-Layer Semantic Map Standard & Fail-Closed Geofence Validator (`unitree-layered-semantic-map`): [Github](https://github.com/guma-robots/unitree-layered-semantic-map)
 * Overview of Humanoid Robots：
 
 <!-- |---|`arXiv`|---|---|---| -->
